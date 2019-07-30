@@ -1,0 +1,1 @@
+This page of the wiki will contain styling guidelines.
