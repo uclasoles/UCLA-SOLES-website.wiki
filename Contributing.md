@@ -8,7 +8,9 @@ The following commands can be used to quickly get setup with a local version of 
 > npm install
 ```
 
-After running `npm install`, you should be able to run `npm start` to host a web server on your local machine. Then, the website should be viewable at http://localhost:3000 .
+After running `npm install`, you will need to obtain a copy of our Firebase development credentials before you can host a local development version of the website. These credentials are obtainable by sending an email and name to kyleromero98@gmail.com . We may use this information to verify your identity as a SOLES member.
+
+Once obtaining your development credentials, you will be able to host a local version of the SOLES website by running `npm start`. Then, the website should be viewable at http://localhost:3000 .
 
 # Creating a New Issue
 
