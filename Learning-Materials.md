@@ -1,1 +1,3 @@
-This Wiki page will contain learning materials that have been used to create our site.
+The following is a GitHub project with a great example of a [React-Redux-Firebase Application](https://github.com/iamshaunjp/React-Redux-Firebase-App).
+
+Furthermore, a quick Google search for any of the technologies used in this application will yield great results. When in doubt, you can always ask a question to other contributors by tagging an [Issue](https://github.com/uclasoles/UCLA-SOLES-website/issues) as a question.
